@@ -13,6 +13,8 @@ import YogaZumbaSession from './pages/YogaZumbaSession';
 import AttendanceGoalsRewards from './pages/AttendanceGoalsRewards';
 import WellVantageSubscription from './pages/WellVantageSubscription';
 import UnitPreferences from './pages/UnitPreferences';
+import LeadManagement from './pages/LeadManagement';
+import AddLead from './pages/AddLead';
 import ProtectedRoute from './components/ProtectedRoute';
 import './App.css';
 
@@ -83,6 +85,22 @@ function App() {
               element={
                 <ProtectedRoute>
                   <UnitPreferences />
+                </ProtectedRoute>
+              } 
+            />
+            <Route 
+              path="/leads" 
+              element={
+                <ProtectedRoute>
+                  <LeadManagement />
+                </ProtectedRoute>
+              } 
+            />
+            <Route 
+              path="/add-lead" 
+              element={
+                <ProtectedRoute>
+                  <AddLead />
                 </ProtectedRoute>
               } 
             />

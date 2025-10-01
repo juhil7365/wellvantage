@@ -14,6 +14,7 @@ const Dashboard = () => {
     { name: 'Switch Gym', icon: '🔄', action: () => {} },
     { name: 'Edit Profile', icon: '✏️', action: () => {} },
     { name: 'Add Gym', icon: '➕', action: () => {} },
+    { name: 'Lead Management', icon: '👥', action: () => navigate('/leads') },
     { name: 'Advertise Your Gym', icon: '📢', action: () => navigate('/advertise') },
     { name: 'Message Inbox', icon: '💬', action: () => navigate('/notification') },
     { name: 'Yoga and Zumba Session', icon: '🧘', action: () => navigate('/yoga-zumba') },
